@@ -1,0 +1,7 @@
+numpy
+Pillow
+torch
+torchvision
+torchmetrics
+pycocotools
+pytest
