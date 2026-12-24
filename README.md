@@ -9,7 +9,7 @@ radiographs, using the open [DENTEX](https://zenodo.org/records/7812323) dataset
 
 ## Progress
 - [x] Project scaffold, README, plan
-- [ ] Annotation parsing (`annotations.py`) + tests
+- [x] Annotation parsing (`annotations.py`) + tests
 - [ ] `inspect_data.py`: check the real DENTEX schema
 - [ ] Stratified split (`splits.py`, `make_split.py`) + tests
 - [ ] `show_samples.py`: look at the images and boxes
